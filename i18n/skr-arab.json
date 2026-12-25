@@ -1,8 +1,16 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"nstab-forum": "فورم"
+	"dplforum-desc": "DPL بنیاد فورم توسیع",
+	"nstab-forum": "فورم",
+	"tooltip-ca-nstab-forum": "فورم صفحہ ݙیکھو",
+	"dplforum-by": "$1 ولوں",
+	"dplforum-edited": "- آخری سودھا",
+	"dplforum-never": "کݙاہیں کائنی",
+	"dplforum-toofew": "DPL Forum: ٻہوں گھٹ کیٹیگریاں!",
+	"dplforum-toomany": "DPL Forum: ٻہوں زیادہ کیٹیگریاں!"
 }
